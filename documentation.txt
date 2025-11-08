@@ -1,0 +1,16 @@
+1:) npm create vite@latest ecommerce-frontend
+    * Select React
+    * Select JavaScript
+    * No
+    * Yes
+
+2:) cd .\ecommerce-frontend
+
+3:) npm i @reduxjs/toolkit react-redux
+4:) npm i react-router-dom
+5:) npm i react-icons
+6:) serach in google tailwind css using vite
+7:) Follow the documentation 
+8:) npm install tailwindcss @tailwindcss/vite
+9:) npm i react-hot-toast
+
